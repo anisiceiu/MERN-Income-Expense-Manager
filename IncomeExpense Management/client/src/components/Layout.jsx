@@ -1,5 +1,6 @@
 
 import {Link, Outlet} from 'react-router-dom';
+import { logout } from '../services/authService';
 
 const Layout = () =>
 (<div>
@@ -12,7 +13,7 @@ const Layout = () =>
             <div className="collapse navbar-collapse" id="navbarNav">
                 <ul className="navbar-nav ms-auto">
                     <li className="nav-item">
-                        <Link className="nav-link active" to="/dashboard">Dashboard</Link>
+                        <Link className="nav-link" to="/dashboard">Dashboard</Link>
                     </li>
                     <li className="nav-item">
                         <Link className="nav-link" to="/add-income">Add Income</Link>
@@ -22,6 +23,9 @@ const Layout = () =>
                     </li>
                     <li className="nav-item">
                         <Link className="nav-link" to="/transactions">Transactions</Link>
+                    </li>
+                     <li className="nav-item">
+                        <Link className="nav-link active" onClick={logout} >Logout</Link>
                     </li>
                 </ul>
             </div>
