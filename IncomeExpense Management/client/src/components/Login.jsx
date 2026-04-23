@@ -23,25 +23,25 @@ const Login = () => {
     return (
          <div>
         <div id="login">
-            <h3 class="text-center text-white pt-5">Income Expense Manager</h3>
-            <div class="container">
-                <div id="login-row" class="row justify-content-center align-items-center">
-                    <div id="login-column" class="col-md-6">
-                        <div id="login-box" class="col-md-12">
-                            <form id="login-form" class="form" onSubmit={handleSubmit} z>
-                                <h3 class="text-center">Login</h3>
-                                <div class="form-group">
-                                    <label for="email" >Email:</label><br />
-                                    <input type="email" name="email" id="email" class="form-control" onChange={e => setForm({ ...form, email: e.target.value })} />
+            <h3 className="text-center text-white pt-5">Income Expense Manager</h3>
+            <div className="container">
+                <div id="login-row" className="row justify-content-center align-items-center">
+                    <div id="login-column" className="col-md-6">
+                        <div id="login-box" className="col-md-12">
+                            <form id="login-form" className="form" onSubmit={handleSubmit} >
+                                <h3 className="text-center">Login</h3>
+                                <div className="form-group">
+                                    <label htmlFor="email" >Email:</label><br />
+                                    <input type="email" name="email" id="email" className="form-control" onChange={e => setForm({ ...form, email: e.target.value })} />
                                 </div>
-                                <div class="form-group">
-                                    <label for="password" >Password:</label><br />
-                                    <input type="password" name="password" id="password" class="form-control" onChange={e => setForm({ ...form, password: e.target.value })} />
+                                <div className="form-group">
+                                    <label htmlFor="password" >Password:</label><br />
+                                    <input type="password" name="password" id="password" className="form-control" onChange={e => setForm({ ...form, password: e.target.value })} />
                                 </div>
-                                <div class="form-group">
-                                    <label for="remember-me"><span>Remember me</span> <span><input id="remember-me" name="remember-me" type="checkbox" /></span></label><br/>
+                                <div className="form-group">
+                                    <label htmlFor="remember-me"><span>Remember me</span> <span><input id="remember-me" name="remember-me" type="checkbox" /></span></label><br/>
                                         <div>
-                                            <input type="submit" name="submit" class="login btn btn-primary btn-md" value="Login"/>
+                                            <input type="submit" name="submit" className="login btn btn-primary btn-md" value="Login"/>
                                         </div>
                                        
                                         </div>

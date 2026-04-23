@@ -13,8 +13,9 @@ app.use(cors());
 app.use(express.json());
 
 app.use('/api/auth', require('./routes/authRoutes'));
+app.use('/api/trans', require('./routes/transactionRoutes'));
 
-app.get('/test-protected',require("./middleware/protectedRoute"),(req,res)=>{
+app.get('/test-protected',require("./middleware/authMiddleware"),(req,res)=>{
   res.send("Route Is Protected");
 });
 
