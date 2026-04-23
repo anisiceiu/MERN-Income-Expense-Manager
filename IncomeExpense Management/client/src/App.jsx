@@ -6,6 +6,7 @@ import Login from './components/Login';
 import AddIncome from './components/AddIncome';
 import AddExpense from './components/AddExpense';
 import Transactions from './components/Transactions';
+import ProtectedRoute from './components/ProtectedRoute';
 
 function Home() {
   return <h1>🏠 Home Page</h1>
@@ -84,6 +85,7 @@ function App() {
       <BrowserRouter>
       <Routes>
         {/* Routes that share the Layout */}
+        <Route element={<ProtectedRoute />}>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="add-income" element={<AddIncome />} />
@@ -92,7 +94,7 @@ function App() {
           <Route path="dashboard" element={<Dashboard />} />
           <Route path="*" element={<NoMatch />} />
         </Route>
-
+        </Route>
         {/* Routes without the Layout */}
         <Route path="/login" element={<Login />} />
       </Routes>
